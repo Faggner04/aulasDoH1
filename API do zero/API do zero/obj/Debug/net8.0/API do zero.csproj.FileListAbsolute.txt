@@ -1,0 +1,35 @@
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\appsettings.Development.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\appsettings.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\API do zero.staticwebassets.endpoints.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\API do zero.exe
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\API do zero.deps.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\API do zero.runtimeconfig.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\API do zero.dll
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\API do zero.pdb
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\Microsoft.OpenApi.dll
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.csproj.AssemblyReference.cache
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.AssemblyInfoInputs.cache
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.AssemblyInfo.cs
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.csproj.CoreCompileInputs.cache
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\rjimswa.dswa.cache.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\rjsmrazor.dswa.cache.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\rjsmcshtml.dswa.cache.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\scopedcss\bundle\API do zero.styles.css
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\staticwebassets.build.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\staticwebassets.build.json.cache
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\staticwebassets.development.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do z.6AD80F7A.Up2Date
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.dll
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\refint\API do zero.dll
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.pdb
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\API do zero.genruntimeconfig.cache
+C:\Users\fagne\OneDrive\Documentos\Github\API do zero\API do zero\obj\Debug\net8.0\ref\API do zero.dll

@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\fagne\\OneDrive\\Documentos\\Github\\Aula Humberto\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{47FE41FD-7B87-4C26-9F71-60A502EF106A}|Aula Humberto\\Aula Humberto.csproj|c:\\users\\fagne\\onedrive\\documentos\\github\\aula humberto\\aula humberto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{47FE41FD-7B87-4C26-9F71-60A502EF106A}|Aula Humberto\\Aula Humberto.csproj|solutionrelative:aula humberto\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\fagne\\OneDrive\\Documentos\\Github\\Aula Humberto\\Aula Humberto\\Program.cs",
+              "RelativeDocumentMoniker": "Aula Humberto\\Program.cs",
+              "ToolTip": "C:\\Users\\fagne\\OneDrive\\Documentos\\Github\\Aula Humberto\\Aula Humberto\\Program.cs",
+              "RelativeToolTip": "Aula Humberto\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T22:40:51.887Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
